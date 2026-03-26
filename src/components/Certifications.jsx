@@ -11,6 +11,11 @@ const Certifications = () => {
       title: "Data Analytics Job Simulation",
       issuer: "Deloitte",
       icon: <Briefcase size={32} />
+    },
+    {
+      title: "Full Stack Developer",
+      issuer: "10000 Coders",
+      icon: <Award size={32} />
     }
   ];
 

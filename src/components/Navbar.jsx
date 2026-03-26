@@ -53,7 +53,7 @@ const Navbar = () => {
         </ul>
 
         <div className="nav-actions flex items-center gap-4" style={{ flex: 1, justifyContent: 'flex-end' }}>
-          <a href="/Pavani_Resume.pdf" download className="btn btn-glow">
+          <a href="/resume.pdf" download="resume.pdf" className="btn btn-glow">
             <Download size={18} />
             Resume
           </a>
